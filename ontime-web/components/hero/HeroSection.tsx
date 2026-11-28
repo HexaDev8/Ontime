@@ -32,17 +32,17 @@ import { HeroCarousel, type HeroSlide } from "./HeroCarousel";
 /** Real On Time job photos shown in the hero card. */
 const slides: HeroSlide[] = [
   {
-    src: "/images/hero/Rooftop AC Fixing.png",
+    src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/hero/Rooftop AC Fixing.png",
     alt: "Commercial rooftop condensing unit servicing",
     label: "Commercial Refrigeration Service",
   },
   {
-    src: "/images/hero/Living Room Cleaning.jpeg",
+    src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/hero/Living Room Cleaning.jpeg",
     alt: "Clean living room with freshly vacuumed sofas and wooden floor",
     label: "Home Cleaning",
   },
   {
-    src: "/images/hero/Display Fridge Repair.jpeg",
+    src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/hero/Display Fridge Repair.jpeg",
     alt: "Commercial display fridge fan and cooling unit repair",
     label: "Display Fridge Repair",
   },

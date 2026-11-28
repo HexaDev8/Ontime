@@ -19,7 +19,7 @@ export function BrandLogo({ showTagline = false }: BrandLogoProps) {
   return (
     <Link href="/" className="flex items-center group" aria-label="On Time Private Limited – Home">
       <Image
-        src="/images/logo.png"
+        src="https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/logo.png"
         alt="On Time Logo"
         width={160}
         height={56}

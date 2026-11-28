@@ -25,7 +25,7 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-2 space-y-4">
             <Link href="/" className="inline-flex items-center group" aria-label="On Time Private Limited – Home">
               <Image
-                src="/images/logo.png"
+                src="https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/logo.png"
                 alt="On Time Private Limited"
                 width={180}
                 height={64}

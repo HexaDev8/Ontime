@@ -16,6 +16,15 @@ const nextConfig: NextConfig = {
   allowedDevOrigins: Array.from(
     new Set(["192.168.1.7", "192.168.1.3", ...localIps, "localhost:3000", "*.local"])
   ),
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "abazkfplmmrxxqzy.public.blob.vercel-storage.com",
+        pathname: "/Public/images/**",
+      },
+    ],
+  },
   turbopack: {
     rules: {
       "*.css": {
