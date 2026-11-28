@@ -19,7 +19,7 @@ export const JsonLd: React.FC = () => {
     legalName: "On Time Private Limited",
     url: "https://ontimelimited.com",
     logo: "https://ontimelimited.com/images/logo.png",
-    image: "https://ontimelimited.com/images/services/cleaning-main.jpg",
+    image: "https://ontimelimited.com/images/gallery/apartment-cleaning.jpeg",
     description:
       "On Time Private Limited provides prompt, certified property maintenance, professional cleaning for offices, houses, and student apartments, electrical wiring and plumbing repairs, and precision equipment installation.",
     telephone: "+44-7438-463543",
