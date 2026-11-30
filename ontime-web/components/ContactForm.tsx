@@ -9,7 +9,6 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
-import { motion } from "framer-motion";
 import {
   Send,
   CheckCircle2,
@@ -128,18 +127,7 @@ export const ContactForm: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Left Column: Direct Contact Info & Value Prop */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.12 }}
-            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-            style={{
-              transform: "translateZ(0)",
-              backfaceVisibility: "hidden",
-              WebkitBackfaceVisibility: "hidden",
-            }}
-            className="lg:col-span-5 space-y-6"
-          >
+          <div className="lg:col-span-5 space-y-6">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-100 text-sky-700 text-xs font-bold uppercase tracking-wider">
               <span className="w-2 h-2 rounded-full bg-sky-500 animate-ping"></span>
               Fast Response Desk
@@ -211,23 +199,11 @@ export const ContactForm: React.FC = () => {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </div>
 
           {/* Right Column: Booking Form */}
-          <motion.div
-            id="booking-form"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.12 }}
-            transition={{ duration: 0.5, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
-            style={{
-              transform: "translateZ(0)",
-              backfaceVisibility: "hidden",
-              WebkitBackfaceVisibility: "hidden",
-            }}
-            className="lg:col-span-7 scroll-mt-24"
-          >
-            <div className="p-6 sm:p-8 md:p-10 rounded-3xl border border-slate-200 shadow-xl bg-white">
+          <div id="booking-form" className="lg:col-span-7 scroll-mt-24">
+            <div className="glass-panel p-6 sm:p-8 md:p-10 rounded-3xl border border-slate-200 shadow-xl bg-white/95">
               {submitted ? (
                 <div className="text-center py-10 space-y-4">
                   <div className="w-16 h-16 bg-sky-100 text-sky-600 rounded-full flex items-center justify-center mx-auto">
@@ -406,7 +382,7 @@ export const ContactForm: React.FC = () => {
                   <button
                     type="submit"
                     disabled={submitting}
-                    className="w-full py-4 rounded-xl bg-gradient-to-r from-sky-500 to-sky-600 hover:from-sky-600 hover:to-sky-700 text-white font-bold text-base shadow-md shadow-sky-500/25 hover:shadow-lg hover:shadow-sky-500/35 transition-colors transition-shadow duration-200 flex items-center justify-center gap-2 cursor-pointer"
+                    className="w-full py-4 rounded-xl bg-gradient-to-r from-sky-500 to-sky-600 hover:from-sky-600 hover:to-sky-700 text-white font-bold text-base shadow-md shadow-sky-500/25 hover:shadow-lg hover:shadow-sky-500/35 transition-all duration-200 flex items-center justify-center gap-2"
                   >
                     {submitting ? (
                       <span>Sending your request...</span>
@@ -424,7 +400,7 @@ export const ContactForm: React.FC = () => {
                 </form>
               )}
             </div>
-          </motion.div>
+          </div>
         </div>
       </div>
     </section>

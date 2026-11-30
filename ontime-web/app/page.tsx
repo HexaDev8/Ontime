@@ -19,14 +19,10 @@ import { FaqSection } from "@/components/FaqSection";
 import { ContactForm } from "@/components/ContactForm";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { MotionProvider, ScrollProgressBar } from "@/components/MotionSection";
 
 export default function HomePage() {
   return (
-    <MotionProvider>
-      {/* Real-time Glowing Scroll Progress Indicator */}
-      <ScrollProgressBar />
-
+    <>
       {/* Search Engine, AEO & GEO Structured Data */}
       <JsonLd />
 
@@ -64,6 +60,6 @@ export default function HomePage() {
 
       {/* Global Site Footer */}
       <Footer />
-    </MotionProvider>
+    </>
   );
 }

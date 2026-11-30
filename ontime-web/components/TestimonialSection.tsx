@@ -2,15 +2,11 @@
  * @file app/components/TestimonialSection.tsx
  * @description Social proof and review section highlighting customer satisfaction
  * across offices, student flats, and private home managers.
- * Enhanced with staggered scroll reveal animations.
  */
-
-"use client";
 
 import React from "react";
 import { SectionHeading } from "./SectionHeading";
-import { Star, Building2, Home, GraduationCap } from "lucide-react";
-import { StaggerContainer, StaggerItem } from "./MotionSection";
+import { Star, CheckCircle, Building2, Home, GraduationCap } from "lucide-react";
 
 interface Review {
   name: string;
@@ -66,11 +62,11 @@ export const TestimonialSection: React.FC = () => {
           description="Read verified experiences from clients who rely on On Time Private Limited for maintenance excellence."
         />
 
-        <StaggerContainer className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
           {reviews.map((review, idx) => (
-            <StaggerItem
+            <div
               key={idx}
-              className="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-xs hover:shadow-md transition-shadow duration-300 flex flex-col justify-between h-full"
+              className="bg-white rounded-2xl p-7 border border-slate-200/90 shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between"
             >
               <div>
                 {/* Rating Stars */}
@@ -78,36 +74,36 @@ export const TestimonialSection: React.FC = () => {
                   {[...Array(review.rating)].map((_, i) => (
                     <Star key={i} className="w-4 h-4 fill-current" />
                   ))}
+                  <span className="ml-2 text-xs font-bold text-slate-700">5.0 / 5.0</span>
                 </div>
 
-                {/* Highlight Quote */}
-                <p className="font-bold text-slate-900 text-lg leading-snug mb-3">
+                <p className="text-sm font-bold text-sky-600 mb-2">
                   &ldquo;{review.highlight}&rdquo;
                 </p>
 
-                {/* Full Body Review */}
-                <p className="text-slate-600 text-sm leading-relaxed mb-6">
-                  {review.comment}
+                <p className="text-sm text-slate-600 leading-relaxed italic">
+                  &ldquo;{review.comment}&rdquo;
                 </p>
               </div>
 
-              {/* Author Info */}
-              <div className="flex items-center gap-3 pt-4 border-t border-slate-100">
-                <div className="w-10 h-10 rounded-full bg-sky-50 border border-sky-100 flex items-center justify-center shrink-0">
+              {/* Author info */}
+              <div className="mt-6 pt-4 border-t border-slate-100 flex items-center gap-3">
+                <div className="w-10 h-10 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center">
                   {review.avatarIcon}
                 </div>
                 <div>
-                  <h4 className="font-bold text-slate-900 text-sm">
+                  <h4 className="text-sm font-bold text-slate-900 flex items-center gap-1.5">
                     {review.name}
+                    <CheckCircle className="w-3.5 h-3.5 text-sky-500" />
                   </h4>
                   <p className="text-xs text-slate-500">
-                    {review.role} &bull; {review.companyOrType}
+                    {review.role} • {review.companyOrType}
                   </p>
                 </div>
               </div>
-            </StaggerItem>
+            </div>
           ))}
-        </StaggerContainer>
+        </div>
       </div>
     </section>
   );

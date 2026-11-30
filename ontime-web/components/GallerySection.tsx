@@ -9,7 +9,6 @@
 
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
-import { motion } from "framer-motion";
 import { SectionHeading } from "./SectionHeading";
 import {
   CheckCircle2,
@@ -188,10 +187,11 @@ export const GallerySection: React.FC = () => {
                   setActiveCategory(cat);
                   setLightboxIndex(null);
                 }}
-                className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer shrink-0 ${isActive
-                  ? "bg-sky-500 text-white shadow-md shadow-sky-500/25"
-                  : "bg-slate-100 text-slate-600 hover:bg-sky-50 hover:text-sky-600"
-                  }`}
+                className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition-all cursor-pointer shrink-0 ${
+                  isActive
+                    ? "bg-sky-500 text-white shadow-md shadow-sky-500/25"
+                    : "bg-slate-100 text-slate-600 hover:bg-sky-50 hover:text-sky-600"
+                }`}
               >
                 {cat}
               </button>
@@ -202,24 +202,11 @@ export const GallerySection: React.FC = () => {
         {/* Gallery Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
           {filteredItems.map((item, idx) => (
-            <motion.button
+            <button
               key={item.src}
               type="button"
               onClick={() => setLightboxIndex(idx)}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.1 }}
-              transition={{
-                duration: 0.45,
-                delay: (idx % 3) * 0.08,
-                ease: [0.25, 0.1, 0.25, 1],
-              }}
-              style={{
-                transform: "translateZ(0)",
-                backfaceVisibility: "hidden",
-                WebkitBackfaceVisibility: "hidden",
-              }}
-              className="group relative text-left rounded-3xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl transition-shadow duration-300 bg-slate-900 cursor-pointer focus:outline-none focus:ring-2 focus:ring-sky-500 w-full"
+              className="group relative text-left rounded-3xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl transition-all duration-300 bg-slate-900 cursor-pointer focus:outline-none focus:ring-2 focus:ring-sky-500"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden">
                 <Image
@@ -255,7 +242,7 @@ export const GallerySection: React.FC = () => {
                   </div>
                 </div>
               </div>
-            </motion.button>
+            </button>
           ))}
         </div>
       </div>
@@ -291,7 +278,7 @@ export const GallerySection: React.FC = () => {
                   onClick={() =>
                     setLightboxIndex(
                       (lightboxIndex - 1 + filteredItems.length) %
-                      filteredItems.length
+                        filteredItems.length
                     )
                   }
                   aria-label="Previous photo"

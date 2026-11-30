@@ -10,7 +10,6 @@
 
 import React, { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
-import { motion } from "framer-motion";
 import { SectionHeading } from "./SectionHeading";
 import {
   Check,
@@ -370,20 +369,10 @@ const PastWorkCard: React.FC<PastWorkCardProps> = ({ service, reversed = false }
   const activeImage = service.images[currentImageIndex];
 
   return (
-    <motion.article
+    <article
       id={service.id}
-      initial={{ opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.1 }}
-      transition={{ duration: 0.5, ease: [0.25, 0.1, 0.25, 1] }}
-      style={{
-        transform: "translateZ(0)",
-        backfaceVisibility: "hidden",
-        WebkitBackfaceVisibility: "hidden",
-      }}
-      className={`rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200/90 shadow-md hover:shadow-xl transition-shadow transition-colors duration-200 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white ${
-        reversed ? "lg:flex-row-reverse" : ""
-      }`}
+      className={`glass-panel rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200/90 shadow-md hover:shadow-xl transition-all duration-300 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white ${reversed ? "lg:flex-row-reverse" : ""
+        }`}
     >
       {/* ── Content Column (7 cols) ── */}
       <div className={`space-y-6 lg:col-span-7 ${reversed ? "lg:order-2" : "lg:order-1"}`}>
@@ -503,7 +492,7 @@ const PastWorkCard: React.FC<PastWorkCardProps> = ({ service, reversed = false }
           </div>
         </div>
       </div>
-    </motion.article>
+    </article>
   );
 };
 

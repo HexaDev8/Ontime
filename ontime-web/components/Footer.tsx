@@ -5,12 +5,9 @@
  * social links, and legal notices.
  */
 
-"use client";
-
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
 import {
   ShieldCheck,
   Clock,
@@ -22,18 +19,7 @@ import { navLinks } from "./navigation";
 export const Footer: React.FC = () => {
   return (
     <footer className="bg-slate-900 text-slate-300 pt-16 pb-12 border-t border-slate-800">
-      <motion.div
-        initial={{ opacity: 0, y: 16 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.1 }}
-        transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-        style={{
-          transform: "translateZ(0)",
-          backfaceVisibility: "hidden",
-          WebkitBackfaceVisibility: "hidden",
-        }}
-        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
-      >
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
           {/* Brand & Purpose (2 cols) */}
           <div className="lg:col-span-2 space-y-4">
@@ -64,7 +50,7 @@ export const Footer: React.FC = () => {
                 href="https://www.facebook.com/share/1Dokfxz65B/?mibextid=wwXIfr"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 px-3 py-2 rounded-xl bg-slate-800/80 hover:bg-sky-600 border border-slate-700/80 hover:border-sky-500 text-slate-300 hover:text-white text-xs font-semibold transition-colors duration-200 group"
+                className="inline-flex items-center gap-2.5 px-3 py-2 rounded-xl bg-slate-800/80 hover:bg-sky-600 border border-slate-700/80 hover:border-sky-500 text-slate-300 hover:text-white text-xs font-semibold transition-all group"
                 aria-label="Follow On Time Private Limited on Facebook"
               >
                 <svg
@@ -149,7 +135,7 @@ export const Footer: React.FC = () => {
             Designed by <span className="text-sky-400 font-semibold">hexadevsolutions</span>
           </p>
         </div>
-      </motion.div>
+      </div>
     </footer>
   );
 };
