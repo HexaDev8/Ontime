@@ -341,7 +341,7 @@ export const ContactForm: React.FC = () => {
                         <option value="Electrical Works & Repairs">5. Electrical Works & Safety Fixing</option>
                         <option value="Appliance & Electronics Repair">6.Washing Machine,Tumble Dryers & Electronics Items Repair</option>
                         <option value="Equipment & Appliance Setup">7. TV Mounting & Equipment Installation</option>
-                        <option value="Painting & Tile Repairing">8. Painting Works & Tile Repairs</option>
+                        <option value="Painting & Tile Repairing">8. Painting Works & Tile Repairs</option>￼150 sterling pound to lkr 
                         <option value="Combined Maintenance Package">Combined Property Maintenance Package</option>
                       </select>
                     </div>

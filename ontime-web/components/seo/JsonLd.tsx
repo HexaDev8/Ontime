@@ -13,11 +13,11 @@ export const JsonLd: React.FC = () => {
   const businessSchema = {
     "@context": "https://schema.org",
     "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
-    "@id": "https://ontimelimited.com/#organization",
+    "@id": "https://www.ontimemaintenance.uk/#organization",
     name: "On Time Private Limited",
     alternateName: "On Time Property Care",
     legalName: "On Time Private Limited",
-    url: "https://ontimelimited.com",
+    url: "https://www.ontimemaintenance.uk",
     logo: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/logo.png",
     image: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/gallery/apartment-cleaning.jpeg",
     description:

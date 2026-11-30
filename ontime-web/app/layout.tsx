@@ -17,7 +17,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ontimelimited.com"),
+  metadataBase: new URL("https://www.ontimemaintenance.uk"),
   title: {
     default: "On Time Private Limited",
     template: "%s | On Time Private Limited",
@@ -53,8 +53,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    locale: "en_US",
-    url: "https://ontimelimited.com",
+    locale: "en_GB",
+    url: "https://www.ontimemaintenance.uk",
     title: "On Time Private Limited | Professional Cleaning, Electrical, Plumbing & Equipment Setup",
     description:
       "Reliable property care and maintenance on your schedule. Expert cleaning, licensed electrical/plumbing works, and appliance installation.",
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
     images: ["https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/gallery/apartment-cleaning.jpeg"],
   },
   alternates: {
-    canonical: "https://ontimelimited.com",
+    canonical: "https://www.ontimemaintenance.uk",
   },
   icons: {
     icon: [
