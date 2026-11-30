@@ -2,11 +2,15 @@
  * @file app/components/ProcessSection.tsx
  * @description Step-by-step service execution process section.
  * Outlines the simple 4-stage workflow from inquiry to certified completion.
+ * Enhanced with staggered scroll reveal animations.
  */
+
+"use client";
 
 import React from "react";
 import { SectionHeading } from "./SectionHeading";
 import { CalendarCheck, ShieldAlert, Cpu, ThumbsUp } from "lucide-react";
+import { StaggerContainer, StaggerItem } from "./MotionSection";
 
 const steps = [
   {
@@ -50,11 +54,11 @@ export const ProcessSection: React.FC = () => {
           description="A frictionless, transparent workflow designed to respect your time and safeguard your valuable property assets."
         />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+        <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
           {steps.map((item, idx) => (
-            <div
+            <StaggerItem
               key={idx}
-              className="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-xs hover:shadow-md transition-all duration-200 relative group flex flex-col justify-between"
+              className="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/90 shadow-xs hover:shadow-md transition-shadow duration-200 relative group flex flex-col justify-between h-full"
             >
               <div>
                 <div className="flex items-center justify-between mb-4">
@@ -78,9 +82,9 @@ export const ProcessSection: React.FC = () => {
               <div className="mt-6 pt-3 border-t border-slate-100 text-xs font-semibold text-sky-600 flex items-center gap-1">
                 <span>Phase {item.step} Complete</span>
               </div>
-            </div>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerContainer>
       </div>
     </section>
   );

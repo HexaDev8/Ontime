@@ -22,8 +22,11 @@
  * MUST match the section background (set once on the <section> below).
  */
 
+"use client";
+
 import type { CSSProperties } from "react";
-import { Clock, ShieldCheck, CheckCircle2, WashingMachine, CalendarCheck, Check } from "lucide-react";
+import { motion } from "framer-motion";
+import { Clock, ShieldCheck, CheckCircle2, CalendarCheck, Check } from "lucide-react";
 import { HeroNav } from "./HeroNav";
 import { HeroButton } from "./HeroButton";
 import { HeroTopicTags } from "./HeroTopicTags";
@@ -59,7 +62,7 @@ const dispatchSteps = [
 /** Trust badge floating card (Suggestion 3: Licensed & Insured). */
 function TrustCard({ className = "" }: { className?: string }) {
   return (
-    <div className={`rounded-2xl bg-white/95 backdrop-blur-md p-3.5 shadow-xl shadow-slate-900/10 border border-slate-100 ${className}`}>
+    <div className={`rounded-2xl bg-white p-3.5 shadow-xl shadow-slate-900/10 border border-slate-100 ${className}`}>
       <div className="flex items-center gap-2.5">
         <span className="w-9 h-9 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0">
           <ShieldCheck className="w-5 h-5" />
@@ -96,7 +99,17 @@ export function HeroSection() {
           </div>
 
           {/* ── 2. Copy column ────────────────────────────────────────── */}
-          <div className="flex flex-col pt-4 sm:pt-6 lg:col-span-6 lg:row-start-2 lg:pt-0 lg:pb-2">
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+            style={{
+              transform: "translateZ(0)",
+              backfaceVisibility: "hidden",
+              WebkitBackfaceVisibility: "hidden",
+            }}
+            className="flex flex-col pt-4 sm:pt-6 lg:col-span-6 lg:row-start-2 lg:pt-0 lg:pb-2"
+          >
             {/* Small eyebrow label */}
             <p className="text-xs sm:text-sm font-semibold tracking-wide uppercase text-sky-500 lg:mt-auto">
               Property Care Experts
@@ -126,10 +139,20 @@ export function HeroSection() {
             <div className="mt-6 sm:mt-8 lg:mt-auto">
               <HeroTopicTags />
             </div>
-          </div>
+          </motion.div>
 
           {/* ── 3. Photo card column (spans both rows on desktop) ──────── */}
-          <div className="relative mt-2 lg:mt-0 lg:col-span-6 lg:col-start-7 lg:row-span-2 lg:row-start-1">
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+            style={{
+              transform: "translateZ(0)",
+              backfaceVisibility: "hidden",
+              WebkitBackfaceVisibility: "hidden",
+            }}
+            className="relative mt-2 lg:mt-0 lg:col-span-6 lg:col-start-7 lg:row-span-2 lg:row-start-1"
+          >
             <div className="hero-photo-frame relative">
               <HeroCarousel slides={slides} />
 
@@ -146,7 +169,12 @@ export function HeroSection() {
               </div>
 
               {/* Floating "Service Process" card (desktop only) */}
-              <div className="absolute top-[20%] -left-12 z-10 hidden w-64 rounded-2xl bg-white/95 backdrop-blur-md p-4 shadow-xl shadow-slate-900/10 border border-slate-100 lg:block">
+              <motion.div
+                initial={{ opacity: 0, x: -16 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.5, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+                className="absolute top-[20%] -left-12 z-10 hidden w-64 rounded-2xl bg-white p-4 shadow-xl shadow-slate-900/10 border border-slate-100 lg:block"
+              >
                 <p className="text-xs font-bold text-slate-900 tracking-tight pb-2.5 mb-2.5 border-b border-slate-100">
                   Service Process
                 </p>
@@ -163,16 +191,23 @@ export function HeroSection() {
                     </li>
                   ))}
                 </ul>
-              </div>
+              </motion.div>
 
               {/* Floating trust card — positioned on the right side of the photo (desktop) */}
-              <TrustCard className="absolute top-[58%] -right-10 z-10 hidden lg:block" />
+              <motion.div
+                initial={{ opacity: 0, x: 16 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.5, delay: 0.28, ease: [0.22, 1, 0.36, 1] }}
+                className="absolute top-[58%] -right-10 z-10 hidden lg:block"
+              >
+                <TrustCard />
+              </motion.div>
             </div>
 
             {/* Mobile / Tablet: Service Process & Trust Cards */}
             <div className="mt-4 flex flex-col gap-3 lg:hidden">
               {/* Service Process on Mobile / Tablet */}
-              <div className="rounded-2xl bg-white/95 backdrop-blur-md p-4 shadow-xl shadow-slate-900/10 border border-slate-100">
+              <div className="rounded-2xl bg-white p-4 shadow-xl shadow-slate-900/10 border border-slate-100">
                 <p className="text-xs font-bold text-slate-900 tracking-tight pb-2.5 mb-2.5 border-b border-slate-100">
                   Service Process
                 </p>
@@ -194,7 +229,7 @@ export function HeroSection() {
               {/* Trust Card */}
               <TrustCard className="w-full" />
             </div>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

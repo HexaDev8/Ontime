@@ -13,6 +13,7 @@
 "use client";
 
 import React from "react";
+import { motion } from "framer-motion";
 import { SectionHeading } from "./SectionHeading";
 import {
   Sparkles,
@@ -80,7 +81,18 @@ export const ServicesSection: React.FC = () => {
               ROW 1 (12 cols): PROFESSIONAL CLEANING SERVICES
               Theme: Light Sky Blue Gradient
              ══════════════════════════════════════════════════════════════ */}
-          <div className="md:col-span-12 bg-gradient-to-br from-sky-500 via-sky-600 to-cyan-600 rounded-[2.5rem] p-7 sm:p-10 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.1 }}
+            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+            style={{
+              transform: "translateZ(0)",
+              backfaceVisibility: "hidden",
+              WebkitBackfaceVisibility: "hidden",
+            }}
+            className="md:col-span-12 bg-gradient-to-br from-sky-500 via-sky-600 to-cyan-600 rounded-[2.5rem] p-7 sm:p-10 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group"
+          >
             {/* Background subtle radial glow */}
             <div
               className="absolute -right-20 -bottom-20 w-96 h-96 bg-white/15 rounded-full blur-3xl pointer-events-none"
@@ -207,19 +219,30 @@ export const ServicesSection: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleBookService("Professional Cleaning")}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-sky-600 hover:bg-sky-50 font-bold text-xs shadow-md hover:shadow-lg transition-all group/btn shrink-0 cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-sky-600 hover:bg-sky-50 font-bold text-xs shadow-md hover:shadow-lg transition-colors transition-shadow group/btn shrink-0 cursor-pointer"
               >
                 <span>Book Service</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-0.5" />
               </button>
             </div>
-          </div>
+          </motion.div>
 
           {/* ══════════════════════════════════════════════════════════════
               ROW 2, LEFT (6 cols): PLUMBING WORKS & BATHROOM FITTINGS
               Theme: Dark Slate-900 with Deep Ocean Blue Glow
              ══════════════════════════════════════════════════════════════ */}
-          <div className="md:col-span-6 lg:col-span-6 bg-slate-900 rounded-[2.5rem] p-7 sm:p-9 text-white shadow-xl relative overflow-hidden flex flex-col justify-between border border-blue-500/20 group hover:border-blue-500/40 transition-colors">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.1 }}
+            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+            style={{
+              transform: "translateZ(0)",
+              backfaceVisibility: "hidden",
+              WebkitBackfaceVisibility: "hidden",
+            }}
+            className="md:col-span-6 lg:col-span-6 bg-slate-900 rounded-[2.5rem] p-7 sm:p-9 text-white shadow-xl relative overflow-hidden flex flex-col justify-between border border-blue-500/20 group hover:border-blue-500/40 transition-colors"
+          >
             <div
               className="absolute -right-20 -top-20 w-80 h-80 bg-blue-500/15 rounded-full blur-3xl pointer-events-none group-hover:bg-blue-500/25 transition-all duration-500"
               aria-hidden="true"
@@ -285,19 +308,30 @@ export const ServicesSection: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleBookService("Plumbing & Sanitary Works")}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-xs font-bold text-white shadow-md shadow-blue-500/20 hover:shadow-lg transition-all group/btn shrink-0 cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-xs font-bold text-white shadow-md shadow-blue-500/20 hover:shadow-lg transition-colors transition-shadow group/btn shrink-0 cursor-pointer"
               >
                 <span>Book Service</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-0.5" />
               </button>
             </div>
-          </div>
+          </motion.div>
 
           {/* ══════════════════════════════════════════════════════════════
               ROW 2, RIGHT (6 cols): ELECTRICAL WORKS & ISSUE FIXING
               Theme: Dark Slate-900 with Electric Yellow Glow
              ══════════════════════════════════════════════════════════════ */}
-          <div className="md:col-span-6 lg:col-span-6 bg-slate-900 rounded-[2.5rem] p-7 sm:p-9 text-white shadow-xl relative overflow-hidden flex flex-col justify-between border border-yellow-500/20 group hover:border-yellow-500/40 transition-colors">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.1 }}
+            transition={{ duration: 0.5, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+            style={{
+              transform: "translateZ(0)",
+              backfaceVisibility: "hidden",
+              WebkitBackfaceVisibility: "hidden",
+            }}
+            className="md:col-span-6 lg:col-span-6 bg-slate-900 rounded-[2.5rem] p-7 sm:p-9 text-white shadow-xl relative overflow-hidden flex flex-col justify-between border border-yellow-500/20 group hover:border-yellow-500/40 transition-colors"
+          >
             <div
               className="absolute -right-20 -bottom-20 w-80 h-80 bg-yellow-400/15 rounded-full blur-3xl pointer-events-none group-hover:bg-yellow-400/25 transition-all duration-500"
               aria-hidden="true"
@@ -363,19 +397,30 @@ export const ServicesSection: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleBookService("Electrical Works & Repairs")}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gradient-to-r from-yellow-400 to-amber-400 hover:from-yellow-300 hover:to-amber-300 text-xs font-bold text-slate-950 shadow-md shadow-yellow-500/20 hover:shadow-lg transition-all group/btn shrink-0 cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gradient-to-r from-yellow-400 to-amber-400 hover:from-yellow-300 hover:to-amber-300 text-xs font-bold text-slate-950 shadow-md shadow-yellow-500/20 hover:shadow-lg transition-colors transition-shadow group/btn shrink-0 cursor-pointer"
               >
                 <span>Book Service</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-0.5" />
               </button>
             </div>
-          </div>
+          </motion.div>
 
           {/* ══════════════════════════════════════════════════════════════
               ROW 3, COL 1 (4 cols): AIR CONDITIONING SERVICING & FIXING
               Theme: Dark Slate-900 with Emerald / Fresh Mint Glow
              ══════════════════════════════════════════════════════════════ */}
-          <div className="md:col-span-6 lg:col-span-4 bg-slate-900 rounded-[2.5rem] p-7 sm:p-8 text-white shadow-xl relative overflow-hidden flex flex-col justify-between border border-emerald-500/20 group hover:border-emerald-500/40 transition-colors">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.1 }}
+            transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+            style={{
+              transform: "translateZ(0)",
+              backfaceVisibility: "hidden",
+              WebkitBackfaceVisibility: "hidden",
+            }}
+            className="md:col-span-6 lg:col-span-4 bg-slate-900 rounded-[2.5rem] p-7 sm:p-8 text-white shadow-xl relative overflow-hidden flex flex-col justify-between border border-emerald-500/20 group hover:border-emerald-500/40 transition-colors"
+          >
             <div
               className="absolute -right-16 -top-16 w-72 h-72 bg-emerald-500/15 rounded-full blur-3xl pointer-events-none group-hover:bg-emerald-500/25 transition-all duration-500"
               aria-hidden="true"
@@ -429,19 +474,30 @@ export const ServicesSection: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleBookService("Air Conditioning Servicing")}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-xs font-bold text-white shadow-md shadow-emerald-500/20 hover:shadow-lg transition-all group/btn shrink-0 cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-600 hover:to-emerald-700 text-xs font-bold text-white shadow-md shadow-emerald-500/20 hover:shadow-lg transition-colors transition-shadow group/btn shrink-0 cursor-pointer"
               >
                 <span>Book Service</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-0.5" />
               </button>
             </div>
-          </div>
+          </motion.div>
 
           {/* ══════════════════════════════════════════════════════════════
               ROW 3, COL 2 (4 cols): APPLIANCE & ELECTRONICS REPAIRING
               Theme: Light Sky Blue Gradient (Staggered Center)
              ══════════════════════════════════════════════════════════════ */}
-          <div className="md:col-span-6 lg:col-span-4 bg-gradient-to-br from-sky-500 via-sky-600 to-cyan-600 rounded-[2.5rem] p-7 sm:p-8 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.1 }}
+            transition={{ duration: 0.45, delay: 0.07, ease: [0.22, 1, 0.36, 1] }}
+            style={{
+              transform: "translateZ(0)",
+              backfaceVisibility: "hidden",
+              WebkitBackfaceVisibility: "hidden",
+            }}
+            className="md:col-span-6 lg:col-span-4 bg-gradient-to-br from-sky-500 via-sky-600 to-cyan-600 rounded-[2.5rem] p-7 sm:p-8 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group"
+          >
             <div
               className="absolute -right-16 -bottom-16 w-64 h-64 bg-white/15 rounded-full blur-3xl pointer-events-none"
               aria-hidden="true"
@@ -503,19 +559,30 @@ export const ServicesSection: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleBookService("Appliance & Electronics Repair")}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-sky-600 hover:bg-sky-50 font-bold text-xs shadow-md hover:shadow-lg transition-all group/btn shrink-0 cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-sky-600 hover:bg-sky-50 font-bold text-xs shadow-md hover:shadow-lg transition-colors transition-shadow group/btn shrink-0 cursor-pointer"
               >
                 <span>Book Service</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-0.5" />
               </button>
             </div>
-          </div>
+          </motion.div>
 
           {/* ══════════════════════════════════════════════════════════════
               ROW 3, COL 3 (4 cols): EQUIPMENT & APPLIANCE INSTALLATION
               Theme: Dark Slate-900 with Violet / Purple Precision Glow
              ══════════════════════════════════════════════════════════════ */}
-          <div className="md:col-span-6 lg:col-span-4 bg-slate-900 rounded-[2.5rem] p-7 sm:p-8 text-white shadow-xl relative overflow-hidden flex flex-col justify-between border border-purple-500/20 group hover:border-purple-500/40 transition-colors">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.1 }}
+            transition={{ duration: 0.45, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
+            style={{
+              transform: "translateZ(0)",
+              backfaceVisibility: "hidden",
+              WebkitBackfaceVisibility: "hidden",
+            }}
+            className="md:col-span-6 lg:col-span-4 bg-slate-900 rounded-[2.5rem] p-7 sm:p-8 text-white shadow-xl relative overflow-hidden flex flex-col justify-between border border-purple-500/20 group hover:border-purple-500/40 transition-colors"
+          >
             <div
               className="absolute -right-16 -top-16 w-64 h-64 bg-purple-500/15 rounded-full blur-3xl pointer-events-none group-hover:bg-purple-500/25 transition-all duration-500"
               aria-hidden="true"
@@ -581,19 +648,30 @@ export const ServicesSection: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleBookService("Equipment & Appliance Setup")}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gradient-to-r from-purple-500 to-purple-600 hover:from-purple-600 hover:to-purple-700 text-xs font-bold text-white shadow-md shadow-purple-500/20 hover:shadow-lg transition-all group/btn shrink-0 cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gradient-to-r from-purple-500 to-purple-600 hover:from-purple-600 hover:to-purple-700 text-xs font-bold text-white shadow-md shadow-purple-500/20 hover:shadow-lg transition-colors transition-shadow group/btn shrink-0 cursor-pointer"
               >
                 <span>Book Service</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-0.5" />
               </button>
             </div>
-          </div>
+          </motion.div>
 
           {/* ══════════════════════════════════════════════════════════════
               ROW 4, LEFT (4 cols): PAINTING WORKS & TILE REPAIRING
               Theme: Light Sky Blue Gradient (Staggered Bottom-Left)
              ══════════════════════════════════════════════════════════════ */}
-          <div className="md:col-span-6 lg:col-span-4 bg-gradient-to-br from-sky-500 via-sky-600 to-cyan-600 rounded-[2.5rem] p-7 sm:p-8 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.1 }}
+            transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+            style={{
+              transform: "translateZ(0)",
+              backfaceVisibility: "hidden",
+              WebkitBackfaceVisibility: "hidden",
+            }}
+            className="md:col-span-6 lg:col-span-4 bg-gradient-to-br from-sky-500 via-sky-600 to-cyan-600 rounded-[2.5rem] p-7 sm:p-8 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group"
+          >
             <div
               className="absolute -right-16 -bottom-16 w-64 h-64 bg-white/15 rounded-full blur-3xl pointer-events-none"
               aria-hidden="true"
@@ -655,19 +733,30 @@ export const ServicesSection: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleBookService("Painting & Tile Repairing")}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-sky-600 hover:bg-sky-50 font-bold text-xs shadow-md hover:shadow-lg transition-all group/btn shrink-0 cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-sky-600 hover:bg-sky-50 font-bold text-xs shadow-md hover:shadow-lg transition-colors transition-shadow group/btn shrink-0 cursor-pointer"
               >
                 <span>Book Service</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-0.5" />
               </button>
             </div>
-          </div>
+          </motion.div>
 
           {/* ══════════════════════════════════════════════════════════════
               ROW 4, RIGHT (8 cols): HOTEL KITCHEN EXHAUST & FLAT GRILL CLEANING
               Theme: Deep Navy / Slate with Ember Amber / Orange Glow
              ══════════════════════════════════════════════════════════════ */}
-          <div className="md:col-span-12 lg:col-span-8 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-950 rounded-[2.5rem] p-7 sm:p-10 text-white shadow-xl relative overflow-hidden flex flex-col justify-between border border-amber-500/20 group hover:border-amber-500/40 transition-colors">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.1 }}
+            transition={{ duration: 0.5, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+            style={{
+              transform: "translateZ(0)",
+              backfaceVisibility: "hidden",
+              WebkitBackfaceVisibility: "hidden",
+            }}
+            className="md:col-span-12 lg:col-span-8 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-950 rounded-[2.5rem] p-7 sm:p-10 text-white shadow-xl relative overflow-hidden flex flex-col justify-between border border-amber-500/20 group hover:border-amber-500/40 transition-colors"
+          >
             <div
               className="absolute -right-20 -bottom-20 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none group-hover:bg-amber-500/25 transition-all duration-500"
               aria-hidden="true"
@@ -769,13 +858,13 @@ export const ServicesSection: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleBookService("Hotel Kitchen Exhaust & Grill Cleaning")}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-xs font-bold text-white shadow-md hover:shadow-lg transition-all group/btn shrink-0 cursor-pointer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-xs font-bold text-white shadow-md hover:shadow-lg transition-colors transition-shadow group/btn shrink-0 cursor-pointer"
               >
                 <span>Book Kitchen Exhaust Cleaning</span>
                 <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-0.5" />
               </button>
             </div>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

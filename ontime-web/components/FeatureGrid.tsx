@@ -3,7 +3,10 @@
  * @description Modern multi-column feature grid inspired by SaaS dashboard landing pages.
  * Highlights key company differentiators: punctuality, licensed staff, transparent quotes,
  * and high safety standards with visual icons and glassmorphic micro-cards.
+ * Enhanced with staggered scroll reveal animations.
  */
+
+"use client";
 
 import React from "react";
 import { SectionHeading } from "./SectionHeading";
@@ -14,8 +17,8 @@ import {
   Zap,
   Users2,
   HeartHandshake,
-  CheckCircle,
 } from "lucide-react";
+import { StaggerContainer, StaggerItem } from "./MotionSection";
 
 interface FeatureItem {
   icon: (className?: string) => React.ReactNode;
@@ -87,38 +90,40 @@ export const FeatureGrid: React.FC = () => {
           description="We built On Time Private Limited around one uncompromising principle: delivering exceptional property maintenance exactly when promised."
         />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {features.map((feature, idx) => (
-            <div
+            <StaggerItem
               key={idx}
-              className="glass-panel p-7 rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-lg hover:border-sky-300 transition-all duration-300 flex flex-col justify-between group"
+              className="bg-white p-7 rounded-2xl border border-slate-200/90 shadow-xs hover:shadow-lg hover:border-sky-300 transition-shadow transition-colors duration-200 flex flex-col justify-between group h-full"
             >
               <div>
                 <div className="flex items-center justify-between mb-5">
                   <div className="w-12 h-12 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center group-hover:scale-110 group-hover:bg-sky-500 group-hover:border-sky-500 transition-all duration-200">
-                    {feature.icon("w-6 h-6 text-sky-500 group-hover:text-white transition-colors duration-200")}
+                    {feature.icon(
+                      "w-6 h-6 text-sky-500 group-hover:text-white transition-colors duration-200"
+                    )}
                   </div>
-                  <span className="text-xs font-bold text-sky-700 bg-sky-50/80 px-2.5 py-1 rounded-full border border-sky-200/60">
+                  <span className="text-xs font-bold text-sky-600 bg-sky-50 px-2.5 py-1 rounded-full border border-sky-100">
                     {feature.metric}
                   </span>
                 </div>
 
-                <h3 className="text-lg font-bold text-slate-900 group-hover:text-sky-600 transition-colors">
+                <h3 className="text-xl font-bold text-slate-900 group-hover:text-sky-600 transition-colors">
                   {feature.title}
                 </h3>
 
-                <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">
+                <p className="mt-3 text-slate-600 text-sm leading-relaxed">
                   {feature.description}
                 </p>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-semibold text-slate-500">
-                <CheckCircle className="w-3.5 h-3.5 text-sky-500 shrink-0" />
+              <div className="mt-6 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs text-slate-500 font-medium">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
                 <span>{feature.guaranteeText}</span>
               </div>
-            </div>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerContainer>
       </div>
     </section>
   );
