@@ -2,6 +2,10 @@ import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
+// adding snow fall effect for christmas time
+import Snowfall from "@/components/Snowfall";
+import ChristmasVibe from "@/components/ChristmasLights";
+
 /** Geometric sans close to the reference design; self-hosted by next/font. */
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -120,6 +124,8 @@ export default function RootLayout({
         />
       </head>
       <body className="antialiased bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+        <ChristmasVibe />
+        <Snowfall />
         {children}
       </body>
     </html>
