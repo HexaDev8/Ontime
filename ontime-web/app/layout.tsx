@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next"
 
 // adding snow fall effect for christmas time
 import Snowfall from "@/components/Snowfall";
@@ -129,6 +130,7 @@ export default function RootLayout({
         <ChristmasVibe />
         <Snowfall />
         {children}
+        <Analytics />
       </body>
     </html>
   );
