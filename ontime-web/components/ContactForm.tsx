@@ -301,10 +301,11 @@ export const ContactForm: React.FC = () => {
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 uppercase mb-1.5">
+                      <label htmlFor="preferredDate" className="block text-xs font-bold text-slate-700 uppercase mb-1.5">
                         Preferred Date *
                       </label>
                       <input
+                        id="preferredDate"
                         type="date"
                         required
                         value={formData.preferredDate}
@@ -317,7 +318,7 @@ export const ContactForm: React.FC = () => {
                   {/* Service & Property Type Selectors */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 uppercase mb-1.5 flex items-center justify-between">
+                      <label htmlFor="serviceCategory" className="block text-xs font-bold text-slate-700 uppercase mb-1.5 flex items-center justify-between">
                         <span>Service Required *</span>
                         {highlightService && (
                           <span className="text-[11px] text-sky-600 font-bold animate-pulse">
@@ -326,6 +327,7 @@ export const ContactForm: React.FC = () => {
                         )}
                       </label>
                       <select
+                        id="serviceCategory"
                         ref={selectRef}
                         value={formData.serviceCategory}
                         onChange={(e) => setFormData({ ...formData, serviceCategory: e.target.value })}
@@ -347,10 +349,11 @@ export const ContactForm: React.FC = () => {
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 uppercase mb-1.5">
+                      <label htmlFor="propertyType" className="block text-xs font-bold text-slate-700 uppercase mb-1.5">
                         Property Type *
                       </label>
                       <select
+                        id="propertyType"
                         value={formData.propertyType}
                         onChange={(e) => setFormData({ ...formData, propertyType: e.target.value })}
                         className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-100 text-sm text-slate-900 outline-hidden transition-all bg-white"
@@ -365,10 +368,11 @@ export const ContactForm: React.FC = () => {
 
                   {/* Notes / Details */}
                   <div>
-                    <label className="block text-xs font-bold text-slate-700 uppercase mb-1.5">
+                    <label htmlFor="scopeDetails" className="block text-xs font-bold text-slate-700 uppercase mb-1.5">
                       Scope Details / Notes *
                     </label>
                     <textarea
+                      id="scopeDetails"
                       rows={3}
                       required
                       placeholder="Describe what needs care (e.g., install 55-inch TV & washing machine, deep clean 3-bedroom flat, rewire trip switch...)"
