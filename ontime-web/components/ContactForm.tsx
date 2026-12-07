@@ -152,7 +152,7 @@ export const ContactForm: React.FC = () => {
                   <Phone className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="text-xs font-bold text-slate-400 uppercase">Direct Booking Hotline</h4>
+                  <h3 className="text-xs font-bold text-slate-600 uppercase">Direct Booking Hotline</h3>
                   <a href="tel:+447438463543" className="text-base font-bold text-slate-900 hover:text-sky-600">
                     +44 7438 463543
                   </a>
@@ -166,7 +166,7 @@ export const ContactForm: React.FC = () => {
                   <Mail className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="text-xs font-bold text-slate-400 uppercase">Email Dispatch</h4>
+                  <h3 className="text-xs font-bold text-slate-600 uppercase">Email Dispatch</h3>
                   <a href="mailto:ontime.info@yahoo.com" className="text-base font-bold text-slate-900 hover:text-sky-600 break-all">
                     ontime.info@yahoo.com
                   </a>
@@ -180,7 +180,7 @@ export const ContactForm: React.FC = () => {
                   <Clock className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="text-xs font-bold text-slate-400 uppercase">Operating Hours</h4>
+                  <h3 className="text-xs font-bold text-slate-600 uppercase">Operating Hours</h3>
                   <p className="text-sm font-semibold text-slate-800">Monday to Saturday: 9:00 AM – 5:00 PM</p>
                   <p className="text-xs text-slate-500">Sunday: Closed (On-call emergencies)</p>
                 </div>
@@ -193,7 +193,7 @@ export const ContactForm: React.FC = () => {
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="text-xs font-bold text-slate-400 uppercase">Service & Operating Areas</h4>
+                  <h3 className="text-xs font-bold text-slate-600 uppercase">Service & Operating Areas</h3>
                   <p className="text-sm font-semibold text-slate-900">Southampton & Surrounding Districts</p>
                   <p className="text-xs text-slate-500 ">Domestic, Commercial & Student Properties</p>
                 </div>

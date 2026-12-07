@@ -92,10 +92,10 @@ export const TestimonialSection: React.FC = () => {
                   {review.avatarIcon}
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-slate-900 flex items-center gap-1.5">
+                  <h3 className="text-sm font-bold text-slate-900 flex items-center gap-1.5">
                     {review.name}
                     <CheckCircle className="w-3.5 h-3.5 text-sky-500" />
-                  </h4>
+                  </h3>
                   <p className="text-xs text-slate-500">
                     {review.role} • {review.companyOrType}
                   </p>

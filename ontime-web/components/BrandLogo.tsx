@@ -23,6 +23,7 @@ export function BrandLogo({ showTagline = false }: BrandLogoProps) {
         alt="On Time Logo"
         width={160}
         height={56}
+        sizes="120px"
         className="h-10 sm:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
         priority
       />
