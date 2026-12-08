@@ -47,7 +47,7 @@ export const Footer: React.FC = () => {
             {/* Social Links */}
             <div className="pt-1">
               <a
-                href="https://www.facebook.com/share/1Dokfxz65B/?mibextid=wwXIfr"
+                href="https://www.facebook.com/share/1AAUzcoZqu/?mibextid=wwXIfr"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2.5 px-3 py-2 rounded-xl bg-slate-800/80 hover:bg-sky-600 border border-slate-700/80 hover:border-sky-500 text-slate-300 hover:text-white text-xs font-semibold transition-all group"
