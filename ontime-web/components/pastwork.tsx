@@ -124,7 +124,7 @@ export const pastWorkData: PastWorkItem[] = [
     categoryIcon: <Droplets className="w-3.5 h-3.5" />,
     tagline: "Emergency Leak Mitigation, Drainage & Sanitary Fitting",
     description:
-      "Stop leaks, restore optimal water pressure, and modernize your bathroom plumbing. Our plumbers handle emergency burst pipes, sewer line blockages, PPR/copper piping installations, and precision assembly of luxury bathroom commodes, mixer taps, shower sets, and hot water geysers.",
+      "Stop leaks, restore optimal water pressure, and modernize your bathroom plumbing. Our plumbers handle emergency burst pipes, sewer line blockages, PPR/copper piping installations, and precision assembly of modern toilet fittings, mixer taps, shower sets, and boilers / water heaters.",
     images: [
       {
         src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Sanitary Fittings.jpeg",
@@ -143,8 +143,8 @@ export const pastWorkData: PastWorkItem[] = [
       "Emergency burst pipe mitigation & concealed leak repairs",
       "Clogged drain unblocking, waste lines & trap descaling",
       "PPR, PVC & copper pipe plumbing & pressure booster pumps",
-      "Toilet commode, cistern mechanism & bidet spray fitment",
-      "Hot water geyser / shower heater installation & safety seals",
+      "Toilet fittings, cistern mechanism & bidet spray fitment",
+      "Boiler, water heater & shower heater installation & safety seals",
       "Designer washbasin, vanity cabinetry & mixer tap fittings",
     ],
     idealFor: ["Residential Houses", "Apartments", "Commercial Restrooms", "Restaurants"],
@@ -504,7 +504,7 @@ export const PastWork: React.FC = () => {
         <SectionHeading
           badge="Verified Workmanship"
           title="Tailored Property Care,"
-          highlight="Delivered Always On Time"
+          highlight="Proven Across Every Property"
           description="Explore authentic on-site case studies across our 7 core maintenance pillars. Click through each photo gallery to inspect our finished quality."
         />
 

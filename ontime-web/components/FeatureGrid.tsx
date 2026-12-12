@@ -28,11 +28,11 @@ interface FeatureItem {
 const features: FeatureItem[] = [
   {
     icon: (cls) => <Clock className={cls || "w-6 h-6 text-sky-500"} />,
-    title: "Strict Punctuality Guarantee",
+    title: "Punctual & Reliable Arrival",
     description:
-      "We value your busy calendar. Our technicians arrive precisely within the confirmed window, ready with all tools and materials to complete the job on schedule.",
-    metric: "99.8% On-Time",
-    guaranteeText: "On-time arrival or 10% fee credit",
+      "We value your busy calendar. Our technicians arrive within the confirmed window, ready with all tools and materials to complete the job on schedule.",
+    metric: "Always Punctual",
+    guaranteeText: "Confirmed arrival windows with proactive updates",
   },
   {
     icon: (cls) => <ShieldCheck className={cls || "w-6 h-6 text-sky-500"} />,
@@ -47,7 +47,7 @@ const features: FeatureItem[] = [
     title: "Commercial & Domestic Mastery",
     description:
       "Whether you run a high-traffic corporate office or manage student apartments, we tailor our procedures and grade of equipment to your unique standards.",
-    metric: "2,500+ Properties",
+    metric: "All Property Types",
     guaranteeText: "Tailored checklists per property type",
   },
   {
@@ -63,7 +63,7 @@ const features: FeatureItem[] = [
     title: "Dedicated Account Coordination",
     description:
       "Direct line of communication with our operations desk for continuous oversight, scheduled audits, and streamlined multi-property invoicing.",
-    metric: "24/7 Desk",
+    metric: "Mon–Sat Desk",
     guaranteeText: "Single point of contact for all requests",
   },
   {

@@ -9,7 +9,7 @@ export const faqData: FaqItem[] = [
     category: "Services & Scope",
     question: "What specific maintenance services does On Time Private Limited offer?",
     answer:
-      "On Time Private Limited specializes in three core property care pillars: 1) Professional deep cleaning and regular sanitization for offices, private houses, homes, and student apartments; 2) Comprehensive electrical repairs (wiring, socket overhauls, lightbulb setups) and plumbing maintenance (leak stops, tap replacements, pipe clears); and 3) Professional equipment installation including washing machines, microwaves, televisions, and kitchen appliances.",
+      "On Time Private Limited specializes in comprehensive property care services: professional deep cleaning and regular sanitization for offices, private houses, and student apartments; commercial hotel kitchen exhaust and flat grill degreasing; air conditioning servicing and chemical washes; licensed electrical and plumbing repairs; painting and tile repairs; and precision installation of TVs, washing machines, and kitchen appliances.",
   },
   {
     category: "Scheduling & Availability",

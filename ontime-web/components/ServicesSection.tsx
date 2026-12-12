@@ -103,14 +103,6 @@ export const ServicesSection: React.FC = () => {
                   <p className="mt-3 text-sm sm:text-base text-sky-100 leading-relaxed">
                     Whether you need everyday upkeep or full-scale deep sanitization, our certified teams deliver meticulous results across homes, workplaces, and student properties.
                   </p>
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md text-white text-xs border border-white/20">
-                      <ShieldCheck className="w-3.5 h-3.5 text-sky-100" /> Hospital-Grade Disinfectants
-                    </span>
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md text-white text-xs border border-white/20">
-                      <Clock className="w-3.5 h-3.5 text-sky-100" /> Flexible Contract or One-Off
-                    </span>
-                  </div>
                 </div>
 
                 <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -196,11 +188,11 @@ export const ServicesSection: React.FC = () => {
             <div className="mt-6 pt-5 border-t border-white/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs">
               <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
                 <div className="flex items-center gap-2 text-sky-100">
-                  <CheckCircle2 className="w-4 h-4 text-white shrink-0" />
+                  <Clock className="w-4 h-4 text-white shrink-0" />
                   <span>One-off or regular contracts</span>
                 </div>
                 <div className="flex items-center gap-2 text-sky-100">
-                  <Clock className="w-4 h-4 text-white shrink-0" />
+                  <ShieldCheck className="w-4 h-4 text-white shrink-0" />
                   <span>Hospital-grade disinfectants</span>
                 </div>
               </div>
@@ -269,10 +261,10 @@ export const ServicesSection: React.FC = () => {
                     Bathroom Fittings
                   </div>
                   <ul className="mt-2.5 space-y-1.5 text-[11px] text-slate-300">
-                    <li>• Toilet commode & cistern assembly</li>
+                    <li>• Toilet fittings & cistern assembly</li>
                     <li>• Mixer taps, shower heads & valves</li>
                     <li>• Washbasins & vanity cabinetry</li>
-                    <li>• Hot water geyser connection & seals</li>
+                    <li>• Boiler & water heater connections & seals</li>
                   </ul>
                 </div>
               </div>
