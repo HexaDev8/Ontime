@@ -55,19 +55,19 @@ export const pastWorkData: PastWorkItem[] = [
       "Maintain an immaculate, hygienic, and welcoming environment with our specialized deep cleaning teams. From corporate floors requiring pristine presentation to fast student apartment turnovers and private villa sanitization, we deploy industrial HEPA scrubbers, rotary polishers, and hospital-grade eco disinfectants.",
     images: [
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Apartment Cleaning.jpeg",
+        src: "/images/pastwork/Apartment Cleaning.jpeg",
         caption: "Apartments cleaning & sanitization",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Bathroom Cleaning.jpeg",
+        src: "/images/pastwork/Bathroom Cleaning.jpeg",
         caption: "Bathroom clean & sanitization",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Student Apartment Cleaning.jpeg",
+        src: "/images/pastwork/Student Apartment Cleaning.jpeg",
         caption: "Student apartment cleaning & sanitization",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Office Cleaning.jpeg",
+        src: "/images/pastwork/Office Cleaning.jpeg",
         caption: "Office cleaning & sanitization",
       },
     ],
@@ -93,15 +93,15 @@ export const pastWorkData: PastWorkItem[] = [
       "Restore ice-cold airflow, eliminate musty odors, and prevent compressor burnout. Our certified HVAC technicians perform high-pressure chemical coil washes, anti-bacterial filter sanitization, drain pipe descaling, R32 & R410A refrigerant gas top-ups, and PCB electrical troubleshooting.",
     images: [
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Roof Top AC Repair.jpeg",
+        src: "/images/pastwork/Roof Top AC Repair.jpeg",
         caption: "Roof top ac repair",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Compressor replacement.jpeg",
+        src: "/images/pastwork/Compressor replacement.jpeg",
         caption: "Compressor replacement",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Shop Refrigerator Repair.jpeg",
+        src: "/images/pastwork/Shop Refrigerator Repair.jpeg",
         caption: "Shop display refrigerator repair",
       },
     ],
@@ -127,15 +127,15 @@ export const pastWorkData: PastWorkItem[] = [
       "Stop leaks, restore optimal water pressure, and modernize your bathroom plumbing. Our plumbers handle emergency burst pipes, sewer line blockages, PPR/copper piping installations, and precision assembly of modern toilet fittings, mixer taps, shower sets, and boilers / water heaters.",
     images: [
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Sanitary Fittings.jpeg",
+        src: "/images/pastwork/Sanitary Fittings.jpeg",
         caption: "Sanitary fittings",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Hot Water Pipe installation.jpeg",
+        src: "/images/pastwork/Hot Water Pipe installation.jpeg",
         caption: "Hot water pipe installation",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Shower installation.jpeg",
+        src: "/images/pastwork/Shower installation.jpeg",
         caption: "Shower installation",
       },
     ],
@@ -161,15 +161,15 @@ export const pastWorkData: PastWorkItem[] = [
       "Guarantee uninterrupted, safe electrical power with certified electricians. We diagnose tripping safety breakers, short circuits, and voltage fluctuations, while offering complete rewiring, modern distribution board (DB) installations, chandeliers, architectural LED downlights, and security lighting.",
     images: [
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Distribution board installation.jpg",
+        src: "/images/pastwork/Distribution board installation.jpg",
         caption: "Distribution board installation",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Flood light installation.jpg",
+        src: "/images/pastwork/Flood light installation.jpg",
         caption: "Flood light installation",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Shop light installation.jpg",
+        src: "/images/pastwork/Shop light installation.jpg",
         caption: "Shop light installation",
       },
     ],
@@ -195,19 +195,19 @@ export const pastWorkData: PastWorkItem[] = [
       "Extend the lifespan of your valuable appliances with rapid diagnostic repairs. Our appliance technicians service refrigerators, washing machines, microwaves, and electric ovens, sourcing genuine replacement parts for thermostats, drum bearings, drain pumps, and power control boards.",
     images: [
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Compressor installation.jpeg",
+        src: "/images/pastwork/Compressor installation.jpeg",
         caption: "Compressor installation",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Electronic Equipment Repairing.jpeg",
+        src: "/images/pastwork/Electronic Equipment Repairing.jpeg",
         caption: "Electronic Equipment Repairing",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Shop Refrigerator Repair.jpeg",
+        src: "/images/pastwork/Shop Refrigerator Repair.jpeg",
         caption: "Shop Refrigerator Repair",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Refrigerator Repair.jpeg",
+        src: "/images/pastwork/Refrigerator Repair.jpeg",
         caption: "Refrigerator Repair",
       },
     ],
@@ -233,15 +233,15 @@ export const pastWorkData: PastWorkItem[] = [
       "Turnkey installation and secure anchoring for modern home and commercial electronics. We provide precision wall mounting for flat-screen displays up to 85 inches, clean cable trunking, anti-vibration leveling, and water/drain plumbing connections for washing machines and smart refrigerators.",
     images: [
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/TV Mounting.jpg",
+        src: "/images/pastwork/TV Mounting.jpg",
         caption: "TV wall mounting",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Washing Machine Installation.jpeg",
+        src: "/images/pastwork/Washing Machine Installation.jpeg",
         caption: "Washing Machine Installation",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/TV Mounting Office.jpeg",
+        src: "/images/pastwork/TV Mounting Office.jpeg",
         caption: "TV Mounting in Meeting Room",
       },
     ],
@@ -267,15 +267,15 @@ export const pastWorkData: PastWorkItem[] = [
       "Restore beauty and durability to walls, floors, and ceilings. Our skilled artisans provide smooth interior emulsion coats, weather-resistant exterior painting, cracked and hollow tile replacement, high-performance waterproof regrouting, and seamless plaster crack repairs.",
     images: [
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Bathroom Tiling.jpeg",
+        src: "/images/pastwork/Bathroom Tiling.jpeg",
         caption: "Bathroom Tiling",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Floor Polishing.jpeg",
+        src: "/images/pastwork/Floor Polishing.jpeg",
         caption: "Floor Polishing",
       },
       {
-        src: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/pastwork/Floor Tiling.jpeg",
+        src: "/images/pastwork/Floor Tiling.jpeg",
         caption: "Floor Tiling",
       },
     ],

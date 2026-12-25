@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     siteName: "On Time Private Limited",
     images: [
       {
-        url: "https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/gallery/apartment-cleaning.jpeg",
+        url: "/images/gallery/apartment-cleaning.jpeg",
         width: 1200,
         height: 630,
         alt: "On Time Private Limited Property Care Services",
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     title: "On Time Private Limited | Property Care & Maintenance",
     description:
       "Punctual, certified property maintenance: cleaning, electrical, plumbing, and equipment setup.",
-    images: ["https://abazkfplmmrxxqzy.public.blob.vercel-storage.com/Public/images/gallery/apartment-cleaning.jpeg"],
+    images: ["/images/gallery/apartment-cleaning.jpeg"],
   },
   alternates: {
     canonical: "https://www.ontimemaintenance.uk",
